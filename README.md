@@ -1,6 +1,6 @@
 # TradePulse Pro
 
-Windows 64-bit Multi-Exchange Trading, Backtesting & NVDA-Accessible Terminal by AudioRealm.
+Official Windows release repository for TradePulse Pro by AudioRealm.
 
-Official Product Page, Download & Complete A-to-Z Guide:
-https://audiorealm.github.io/TradePulsePro/
+Download & Complete A-to-Z Guide on the AudioRealm Homepage:
+https://audiorealm.github.io/#app5
