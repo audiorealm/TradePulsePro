@@ -30,7 +30,6 @@
     .tip-box { background:#0f2521; border:2px solid var(--green); border-radius:10px; padding:18px; margin:18px 0; }
     .cta-group { display:flex; flex-wrap:wrap; gap:12px; margin-top:18px; }
     .btn-primary { display:inline-block; background:var(--green); color:#04101d; padding:13px 22px; border-radius:8px; font-weight:800; text-decoration:none; font-size:1.02rem; }
-    .btn-secondary { display:inline-block; background:transparent; color:var(--text); border:2px solid var(--accent); padding:11px 18px; border-radius:8px; font-weight:700; text-decoration:none; }
     .badge { display:inline-block; background:#172e47; color:var(--accent); border:1px solid var(--accent); padding:4px 12px; border-radius:999px; font-size:0.85rem; font-weight:700; margin-bottom:10px; }
     ul li, ol li { margin-bottom:8px; }
     code { background:#0a1222; padding:2px 6px; border-radius:4px; color:#fde047; }
@@ -48,8 +47,8 @@
         <a class="brand" href="https://audiorealm.github.io/">AudioRealm</a>
         <ul class="nav-links">
           <li><a href="https://audiorealm.github.io/">Home</a></li>
-          <li><a href="#basics">1. Trading Basics (Zero to Hero)</a></li>
-          <li><a href="#screens">2. Every Screen &amp; Option Explained</a></li>
+          <li><a href="#basics">1. Trading Basics</a></li>
+          <li><a href="#screens">2. Every Screen &amp; Option</a></li>
           <li><a href="#blueprint">3. Safe Profit Blueprint</a></li>
           <li><a href="#blind-guide">4. Blind &amp; NVDA Guide</a></li>
           <li><a href="#license">Pro License</a></li>
@@ -67,16 +66,15 @@
       </p>
       <div class="cta-group">
         <a class="btn-primary" href="https://github.com/audiorealm/TradePulsePro/releases/latest/download/TradePulsePro.zip">Download TradePulsePro.zip (Windows)</a>
-        <a class="btn-secondary" href="#basics">Read Complete A-to-Z Beginner Guide Below</a>
       </div>
     </section>
 
     <section class="card highlight" aria-labelledby="quick-facts">
       <h2 id="quick-facts">Quick Overview: How TradePulse Pro Protects Your Capital</h2>
       <ul>
-        <li><strong>No Source Needed &amp; Portable:</strong> Extract <code>TradePulsePro.zip</code> and double-click <code>TradePulsePro.exe</code>.</li>
-        <li><strong>Exchange-Side OCO Protection:</strong> On Binance Spot, buying automatically places Stop-Loss and Take-Profit orders directly on Binance's servers—protecting you even if your PC or Wi-Fi disconnects.</li>
-        <li><strong>3% Daily Loss Kill-Switch:</strong> If daily realized losses hit 3%, the Auto-Bot stops new entries automatically to protect your capital.</li>
+        <li><strong>Portable Windows App:</strong> Extract <code>TradePulsePro.zip</code> and run <code>TradePulsePro.exe</code> directly.</li>
+        <li><strong>Exchange-Side OCO Protection:</strong> Buying on Binance Spot automatically places Stop-Loss and Take-Profit orders directly on Binance's servers—protecting you even if your PC or Wi-Fi disconnects.</li>
+        <li><strong>3% Daily Loss Kill-Switch:</strong> If daily realized losses hit 3%, the Auto-Bot pauses new entries automatically to protect your capital.</li>
         <li><strong>Windows DPAPI Encrypted API Vault:</strong> Your API keys are encrypted locally for your Windows user only and never uploaded anywhere except signed official exchange requests.</li>
       </ul>
     </section>
@@ -153,7 +151,7 @@
         <li><strong>Get API Key Button:</strong> Opens your selected broker's official API management page directly in your browser.</li>
         <li><strong>API Key &amp; API Secret:</strong> Encrypted on your PC via <strong>Windows DPAPI</strong>. <span style="color:#fca5a5;">CRITICAL RULE: When creating keys on Binance/Bybit/MEXC, enable Spot Trading ONLY — NEVER check Withdrawals!</span></li>
         <li><strong>Max Order ($) &amp; Daily Loss Cap ($):</strong> Hard safety ceiling so no single trade exceeds your dollar limit.</li>
-        <li><strong>Save &amp; Connect / Refresh Wallet / Remove Keys:</strong> Saves encrypted keys, fetches live exchange asset balances (`Free` vs `Locked` in OCO), and lists active open exchange orders.</li>
+        <li><strong>Save &amp; Connect / Refresh Wallet / Remove Keys:</strong> Saves encrypted keys, fetches live exchange asset balances (<code>Free</code> vs <code>Locked</code> in OCO), and lists active open exchange orders.</li>
         <li><strong>Spot BUY + OCO:</strong> Buys exact USDT amount at market price, automatically subtracts exchange fees, rounds to exact <code>LOT_SIZE</code> / <code>tickSize</code> rules, and places protective server-side Stop-Loss + Take-Profit on Binance.</li>
         <li><strong>Spot SELL Asset:</strong> Sells free balance of the selected pair back to USDT immediately.</li>
         <li><strong>Cancel Order:</strong> Cancels a selected open order (needed before Spot Selling if funds are locked in an OCO order).</li>
@@ -208,13 +206,12 @@
       <p>Copy your <code>Hardware ID</code> from Screen 7 (<em>Voice &amp; Pro License</em>) and send it on WhatsApp to <strong>Salman Ali</strong>: <code>03339922355</code> (<code>+92 333 9922355</code>).</p>
       <div class="cta-group">
         <a class="btn-primary" href="https://wa.me/923339922355?text=Assalamualaikum%20Salman%20Ali%2C%20I%20want%20to%20buy%20TradePulse%20Pro%20License.">Get Pro License on WhatsApp</a>
-        <a class="btn-secondary" href="https://github.com/audiorealm/TradePulsePro/releases/latest/download/TradePulsePro.zip">Download TradePulsePro.zip</a>
       </div>
     </section>
   </main>
 
   <footer class="container">
-    <p>&copy; 2026 <a href="https://audiorealm.github.io/">AudioRealm</a> by Salman Ali (WhatsApp: 03339922355) &bull; <a href="https://audiorealm.github.io/guides.html">All Guides</a></p>
+    <p>&copy; 2026 <a href="https://audiorealm.github.io/">AudioRealm</a> by Salman Ali (WhatsApp: 03339922355).</p>
   </footer>
 </body>
 </html>
